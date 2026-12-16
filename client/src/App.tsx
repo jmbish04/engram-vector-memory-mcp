@@ -461,9 +461,7 @@ export default function MemoryCommandCenter() {
       <header className="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-md">
         <div className="container mx-auto max-w-5xl px-4 h-14 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="h-8 w-8 rounded-lg bg-zinc-100 flex items-center justify-center">
-              <Brain className="h-5 w-5 text-zinc-900" />
-            </div>
+            <img src="/logo.svg" alt="" className="h-8 w-8" />
             <span className="font-bold tracking-tight text-zinc-100">Colby<span className="text-zinc-500 font-normal">MemoryNode</span></span>
           </div>
           

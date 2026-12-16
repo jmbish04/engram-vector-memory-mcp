@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="engram-vector-memory-mcp" data-icon="lucide:memory-stick">
+  <defs><radialGradient id="g355" cx="30%" cy="25%"><stop offset="0" stop-color="hsl(355 72% 56%)"/><stop offset="1" stop-color="hsl(120 68% 40%)"/></radialGradient></defs>
+  <rect width="256" height="256" rx="64" fill="url(#g355)"/>
+  <svg x="51" y="51" width="154" height="154" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12v-2" />
+  <path d="M12 18v-2" />
+  <path d="M16 12v-2" />
+  <path d="M16 18v-2" />
+  <path d="M2 11h1.5" />
+  <path d="M20 18v-2" />
+  <path d="M20.5 11H22" />
+  <path d="M4 18v-2" />
+  <path d="M8 12v-2" />
+  <path d="M8 18v-2" />
+  <rect x="2" y="6" width="20" height="10" rx="2" /></svg>
+</svg>
