@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { 
-  Brain, 
   Search, 
   Send, 
   Activity, 
